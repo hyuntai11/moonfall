@@ -1,0 +1,24 @@
+{
+  "id": "./",
+  "name": "월식: MOONFALL",
+  "short_name": "월식",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
+  "display": "fullscreen",
+  "orientation": "portrait-primary",
+  "background_color": "#10121e",
+  "theme_color": "#10121e",
+  "icons": [
+    {
+      "src": "./moonfall-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
